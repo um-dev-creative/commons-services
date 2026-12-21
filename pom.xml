@@ -67,7 +67,7 @@ IMPORTANTE CONSIDERAR:
         <rewrite.plugin.version>5.42.0</rewrite.plugin.version>
         <rewrite.recipe.version>5.21.0</rewrite.recipe.version>
         <aws.sdk.version>2.54.5</aws.sdk.version>
-        <apache.tomcat.version>11.0.26</apache.tomcat.version>
+        <apache.tomcat.version>11.0.29</apache.tomcat.version>
         <jackson.annotations.version>2.22</jackson.annotations.version>
         <jackson3.version>3.2.3</jackson3.version>
         <logback.version>1.6.5</logback.version>
